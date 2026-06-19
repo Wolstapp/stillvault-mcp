@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest an improvement to the MCP server or its onboarding.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Note: this server is a deliberately-thin shim over the `stillvault` CLI. Requests
+        that would move secret-handling or cryptography into the server are out of scope —
+        that belongs in the CLI. Onboarding, tool clarity, and compatibility ideas are
+        very welcome.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: The use case, not just the proposed solution.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

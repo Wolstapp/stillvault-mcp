@@ -1,0 +1,13 @@
+{
+  "//": "Reference Claude Desktop config. Merge the `stillvault` block into your existing mcpServers. Replace claude-prod / <your-org-id> with the agent id you enrolled and your org id.",
+  "mcpServers": {
+    "stillvault": {
+      "command": "npx",
+      "args": ["-y", "@wolstapp/stillvault-mcp"],
+      "env": {
+        "STILLVAULT_AGENT": "claude-prod",
+        "STILLVAULT_TENANT": "<your-org-id>"
+      }
+    }
+  }
+}

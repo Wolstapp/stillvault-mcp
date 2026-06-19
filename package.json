@@ -1,0 +1,51 @@
+{
+  "name": "@wolstapp/stillvault-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Stillvault — human-approved secret release for AI agents, without the secret entering the model's context.",
+  "type": "module",
+  "bin": {
+    "stillvault-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "stillvault",
+    "secrets",
+    "secrets-management",
+    "human-in-the-loop",
+    "ai-agents"
+  ],
+  "homepage": "https://stillvault.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wolstapp/stillvault-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wolstapp/stillvault-mcp/issues"
+  },
+  "author": "Wolstapp Ltd",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  },
+  "license": "Apache-2.0"
+}

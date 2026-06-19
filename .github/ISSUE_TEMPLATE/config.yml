@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/wolstapp/stillvault-mcp/security/advisories/new
+    about: Report security issues privately — never in a public issue.
+  - name: Stillvault documentation
+    url: https://stillvault.ai/docs
+    about: Installing the CLI, enrolling agents, the approval model, and the security page.
+  - name: Questions & discussion
+    url: https://github.com/wolstapp/stillvault-mcp/discussions
+    about: Usage questions and ideas that aren't yet a bug or feature request.

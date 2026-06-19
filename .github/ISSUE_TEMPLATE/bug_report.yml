@@ -1,0 +1,49 @@
+name: Bug report
+description: Something in the MCP server isn't working as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. **Do not include secret values, tokens, or paths you
+        consider sensitive.** For security vulnerabilities, use the
+        [security policy](https://github.com/wolstapp/stillvault-mcp/security/policy)
+        instead of a public issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: The tool call (with secret values redacted), MCP client, and what you observed.
+      placeholder: |
+        1. Configured the server with ...
+        2. Agent called stillvault_run with ...
+        3. Got ...
+    validations:
+      required: true
+  - type: input
+    id: server-version
+    attributes:
+      label: MCP server version
+      placeholder: "@wolstapp/stillvault-mcp 0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: cli-version
+    attributes:
+      label: stillvault CLI version & OS
+      placeholder: "e.g. stillvault on macOS 14 arm64"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Server stderr or client logs, with any secrets redacted.
+      render: shell

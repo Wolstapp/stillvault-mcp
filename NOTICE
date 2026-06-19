@@ -1,0 +1,9 @@
+Stillvault MCP server
+Copyright 2026 Wolstapp Ltd (company number 14963179)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+"Stillvault" and the Stillvault logo are trademarks of Wolstapp Ltd. The Apache 2.0
+licence does not grant permission to use these marks. This package is a client shim;
+the Stillvault service and the `stillvault` CLI it invokes are separate, proprietary
+software and are not covered by this licence.
