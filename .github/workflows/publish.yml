@@ -1,0 +1,24 @@
+name: publish
+# Publishes to npm via Trusted Publishing (OIDC) — no tokens, no OTP.
+# Fires when a GitHub Release is published. Requires a one-time setup on npmjs:
+# package Settings -> Trusted Publisher -> GitHub Actions, repo wolstapp/stillvault-mcp,
+# workflow "publish.yml". (Configure it after the first manual publish.)
+on:
+  release:
+    types: [published]
+permissions:
+  contents: read
+  id-token: write # required for OIDC
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          registry-url: "https://registry.npmjs.org"
+      # Trusted publishing needs npm >= 11.5.1; node 20 ships an older npm.
+      - run: npm install -g npm@latest
+      - run: npm ci
+      - run: npm publish --access public
